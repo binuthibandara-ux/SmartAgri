@@ -1,0 +1,219 @@
+﻿/* ================================================= */
+/* GENERAL */
+/* ================================================= */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f9f3;
+    color: #183b21;
+}
+
+
+/* ================================================= */
+/* LOGIN PAGE */
+/* ================================================= */
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+
+.login-container {
+    width: 100%;
+    max-width: 450px;
+}
+
+
+/* ================================================= */
+/* LOGO SECTION */
+/* ================================================= */
+
+.logo-section {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+
+.login-logo {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+
+.brand-name {
+    font-size: 30px;
+    font-weight: bold;
+    color: #198754;
+    margin-top: 8px;
+    margin-bottom: 5px;
+}
+
+
+.brand-description {
+    color: #777;
+    font-size: 15px;
+    margin: 0;
+}
+
+
+/* ================================================= */
+/* LOGIN CARD */
+/* ================================================= */
+
+.login-card {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+    .login-card h2 {
+        text-align: center;
+        font-size: 30px;
+        font-weight: bold;
+        color: #183b21;
+        margin-bottom: 10px;
+    }
+
+
+.login-subtitle {
+    text-align: center;
+    color: #777;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+
+/* ================================================= */
+/* FORM */
+/* ================================================= */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+
+    .form-group label {
+        display: block;
+        font-size: 15px;
+        font-weight: 600;
+        color: #183b21;
+        margin-bottom: 8px;
+    }
+
+
+.input-group-text {
+    background: #f1f9f3;
+    border: 1px solid #ced4da;
+    color: #198754;
+}
+
+
+.form-control {
+    height: 45px;
+    border: 1px solid #ced4da;
+}
+
+
+    .form-control:focus {
+        border-color: #198754;
+        box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.15);
+    }
+
+
+/* ================================================= */
+/* FORGOT PASSWORD */
+/* ================================================= */
+
+.forgot-password {
+    text-align: right;
+    margin-top: -5px;
+    margin-bottom: 25px;
+}
+
+
+    .forgot-password a {
+        color: #198754;
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+
+        .forgot-password a:hover {
+            text-decoration: underline;
+        }
+
+
+/* ================================================= */
+/* LOGIN BUTTON */
+/* ================================================= */
+
+.login-button {
+    width: 100%;
+}
+
+
+    .login-button .btn {
+        width: 100%;
+        height: 45px;
+        font-size: 16px;
+        font-weight: 600;
+    }
+
+
+/* ================================================= */
+/* REGISTER */
+/* ================================================= */
+
+.register-section {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 15px;
+    color: #777;
+}
+
+
+    .register-section a {
+        color: #198754;
+        font-weight: 600;
+        text-decoration: none;
+        margin-left: 5px;
+    }
+
+
+        .register-section a:hover {
+            text-decoration: underline;
+        }
+
+
+/* ================================================= */
+/* RESPONSIVE */
+/* ================================================= */
+
+@media (max-width: 576px) {
+
+    .login-page {
+        padding: 25px 15px;
+    }
+
+    .login-card {
+        padding: 30px 20px;
+    }
+
+    .login-logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .brand-name {
+        font-size: 27px;
+    }
+}

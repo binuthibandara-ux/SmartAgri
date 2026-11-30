@@ -1,0 +1,367 @@
+﻿
+body {
+    margin: 0;
+    background: #f3f7f2;
+    font-family: Arial, sans-serif;
+    color: #26382c;
+}
+
+.notification-page {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 35px 25px;
+}
+
+/* Page header */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.back-link {
+    color: #287448;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+    .back-link:hover {
+        color: #174d2e;
+    }
+
+.page-title {
+    font-size: 27px;
+    font-weight: 700;
+    color: #245c3a;
+}
+
+.page-subtitle {
+    color: #78857b;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* Summary cards */
+
+.summary-row {
+    margin-top: 20px;
+}
+
+.summary-card {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+    height: 100%;
+}
+
+.summary-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+}
+
+.green-icon {
+    background: #e2f3e8;
+    color: #27804b;
+}
+
+.blue-icon {
+    background: #e5efff;
+    color: #3975c5;
+}
+
+.orange-icon {
+    background: #fff0dd;
+    color: #e18a24;
+}
+
+.summary-card p {
+    color: #7b877e;
+    font-size: 13px;
+    margin: 0;
+}
+
+.summary-card h3 {
+    font-size: 25px;
+    font-weight: 700;
+    color: #263d2e;
+    margin: 4px 0 0;
+}
+
+/* Main card */
+
+.notification-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+/* Tabs */
+
+.notification-tabs {
+    border-bottom: 1px solid #e7ece7;
+    gap: 15px;
+}
+
+    .notification-tabs .nav-link {
+        color: #748176;
+        border: none;
+        padding: 13px 16px;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+        .notification-tabs .nav-link.active {
+            color: #267346;
+            border-bottom: 3px solid #267346;
+            background: transparent;
+        }
+
+        .notification-tabs .nav-link:hover {
+            color: #267346;
+        }
+
+/* Tab content */
+
+.tab-content {
+    padding-top: 25px;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+    .section-heading h4 {
+        font-size: 19px;
+        font-weight: 700;
+        color: #2b4934;
+    }
+
+    .section-heading p {
+        font-size: 13px;
+        color: #829087;
+        margin-top: 7px;
+    }
+
+/* Report form */
+
+.report-form {
+    max-width: 850px;
+}
+
+.form-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #405447;
+    margin-bottom: 8px;
+}
+
+.required {
+    color: #dc3545;
+}
+
+.form-control,
+.form-select {
+    border: 1px solid #dce5dc;
+    border-radius: 8px;
+    padding: 11px 13px;
+    font-size: 14px;
+}
+
+    .form-control:focus,
+    .form-select:focus {
+        border-color: #4a9b68;
+        box-shadow: 0 0 0 3px rgba(74,155,104,0.12);
+    }
+
+.message-textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+.form-actions {
+    margin-top: 25px;
+}
+
+.btn-send {
+    background: #287748;
+    color: white;
+    padding: 11px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: none;
+}
+
+    .btn-send:hover {
+        background: #1e5c36;
+        color: white;
+    }
+
+/* Message items */
+
+.message-item {
+    padding: 20px;
+    border: 1px solid #e5ebe5;
+    border-radius: 11px;
+    margin-bottom: 15px;
+    background: #ffffff;
+    transition: 0.2s ease;
+}
+
+    .message-item:hover {
+        border-color: #a9cdb2;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+    }
+
+.message-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+    .message-top h5 {
+        font-size: 16px;
+        font-weight: 700;
+        color: #304936;
+        margin-top: 9px;
+    }
+
+.message-type {
+    background: #e5f4e9;
+    color: #287448;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.report-type {
+    background: #e8f0ff;
+    color: #3767a8;
+}
+
+.message-content {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #647168;
+    margin: 12px 0;
+    white-space: pre-wrap;
+}
+
+.message-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-top: 1px solid #edf0ed;
+    padding-top: 13px;
+    color: #8a968d;
+    font-size: 12px;
+}
+
+.read-status,
+.unread-status {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.read-status {
+    background: #eeeeee;
+    color: #68736b;
+}
+
+.unread-status {
+    background: #fff0df;
+    color: #c7791e;
+}
+
+.mark-read-link {
+    display: inline-block;
+    color: #287748;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 13px;
+}
+
+    .mark-read-link:hover {
+        color: #174d2e;
+    }
+
+/* Empty state */
+
+.empty-state {
+    text-align: center;
+    padding: 55px 20px;
+    color: #87938a;
+}
+
+    .empty-state i {
+        font-size: 45px;
+        color: #b7c9ba;
+    }
+
+    .empty-state h5 {
+        color: #415548;
+        font-weight: 700;
+        margin-top: 15px;
+    }
+
+    .empty-state p {
+        font-size: 13px;
+    }
+
+/* Status message */
+
+.status-message {
+    display: block;
+    margin: 12px 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .notification-page {
+        padding: 20px 12px;
+    }
+
+    .notification-card {
+        padding: 15px;
+    }
+
+    .page-title {
+        font-size: 22px;
+    }
+
+    .notification-tabs {
+        gap: 0;
+    }
+
+        .notification-tabs .nav-link {
+            padding: 11px 8px;
+            font-size: 12px;
+        }
+
+    .message-footer {
+        flex-direction: column;
+    }
+}

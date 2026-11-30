@@ -1,0 +1,266 @@
+﻿
+body {
+    background: #f4f8f4;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #263b2c;
+}
+
+.notification-page {
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.page-header {
+    margin-bottom: 25px;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #26834a;
+    font-weight: 600;
+}
+
+    .back-link:hover {
+        color: #145c31;
+    }
+
+.page-title {
+    color: #1d6337;
+    font-weight: 700;
+}
+
+.page-subtitle {
+    color: #718074;
+    margin-top: 8px;
+}
+
+.status-message {
+    display: block;
+    margin: 12px 0;
+    font-weight: 600;
+}
+
+.summary-row {
+    margin-top: 20px;
+}
+
+.summary-card {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    height: 100%;
+}
+
+.summary-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+}
+
+.green-icon {
+    background: #e1f4e7;
+    color: #238348;
+}
+
+.orange-icon {
+    background: #fff0d9;
+    color: #d68b1c;
+}
+
+.blue-icon {
+    background: #e2efff;
+    color: #397dc4;
+}
+
+.summary-card p {
+    margin: 0;
+    color: #77847a;
+    font-size: 14px;
+}
+
+.summary-card h3 {
+    margin: 4px 0 0;
+    color: #225f37;
+    font-weight: 700;
+}
+
+.notification-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+    .section-heading h4 {
+        color: #21683a;
+        font-weight: 700;
+    }
+
+    .section-heading p {
+        color: #7a887d;
+        margin: 6px 0 0;
+    }
+
+.report-item {
+    border: 1px solid #e3ebe4;
+    border-radius: 13px;
+    padding: 22px;
+    margin-bottom: 20px;
+    background: #ffffff;
+}
+
+.report-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.report-category {
+    color: #238348;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.report-farmer {
+    margin-top: 8px;
+    color: #2e4935;
+    font-weight: 700;
+}
+
+.report-message {
+    background: #f6faf6;
+    padding: 15px;
+    border-radius: 9px;
+    margin-top: 15px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+}
+
+.report-footer {
+    margin-top: 13px;
+    color: #87948a;
+    font-size: 13px;
+}
+
+.read-status,
+.unread-status {
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.read-status {
+    background: #e3f4e8;
+    color: #258044;
+}
+
+.unread-status {
+    background: #fff0d9;
+    color: #c47a0d;
+}
+
+.mark-read-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: #26834a;
+    font-size: 13px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+    .mark-read-link:hover {
+        color: #145c31;
+    }
+
+.reply-section {
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid #e7eee8;
+}
+
+    .reply-section label {
+        color: #36563e;
+        font-weight: 600;
+    }
+
+    .reply-section textarea {
+        border-radius: 9px;
+        resize: vertical;
+    }
+
+        .reply-section textarea:focus {
+            border-color: #3d985c;
+            box-shadow: 0 0 0 0.2rem rgba(61,152,92,0.12);
+        }
+
+.reply-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 12px;
+}
+
+.btn-reply {
+    background: #258348;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+    .btn-reply:hover {
+        background: #176535;
+        color: white;
+    }
+
+.empty-state {
+    text-align: center;
+    padding: 55px 20px;
+    color: #87948a;
+}
+
+    .empty-state i {
+        font-size: 45px;
+        color: #8db99a;
+    }
+
+    .empty-state h5 {
+        margin-top: 15px;
+        color: #386346;
+    }
+
+@media (max-width: 576px) {
+    .notification-page {
+        margin-top: 20px;
+        padding: 0 12px;
+    }
+
+    .notification-card {
+        padding: 16px;
+    }
+
+    .report-item {
+        padding: 15px;
+    }
+
+    .report-header {
+        flex-direction: column;
+    }
+}

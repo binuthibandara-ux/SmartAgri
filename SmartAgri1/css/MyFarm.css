@@ -1,0 +1,366 @@
+﻿
+/* =========================================
+   SMARTAGRI - MY FARM PAGE
+   Professional responsive design
+========================================= */
+
+:root {
+    --forest: #183b21;
+    --green: #287747;
+    --green-dark: #205d38;
+    --sage: #e9f2e9;
+    --page-bg: #f5f8f4;
+    --white: #ffffff;
+    --text: #25352a;
+    --muted: #718075;
+    --border: #e3eae2;
+    --shadow: 0 5px 22px rgba(24, 59, 33, 0.055);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--page-bg);
+    color: var(--text);
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 15px;
+}
+
+/* Main page */
+
+.myfarm-page {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 32px 38px !important;
+}
+
+/* Page heading */
+
+.page-header {
+    background: var(--forest);
+    color: var(--white);
+    padding: 30px 34px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    position: relative;
+    overflow: hidden;
+    border-left: 5px solid #86b78c;
+}
+
+    .page-header h2 {
+        font-size: 29px;
+        font-weight: 700;
+        margin-bottom: 9px;
+        letter-spacing: -0.5px;
+    }
+
+    .page-header p {
+        color: #d9e8da;
+        font-size: 15px;
+        margin: 0;
+    }
+
+/* Farm overview layout */
+
+.farm-overview-grid {
+    display: grid;
+    grid-template-columns: minmax(320px, 0.85fr) minmax(0, 1.45fr);
+    gap: 24px;
+    align-items: start;
+    margin-bottom: 24px;
+}
+
+/* Main content cards */
+
+.content-card {
+    background: var(--white);
+    padding: 27px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow);
+    min-width: 0;
+}
+
+.farm-overview-grid .content-card {
+    margin-bottom: 0;
+}
+
+.section-title {
+    color: var(--forest);
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid var(--border);
+}
+
+h5.section-title {
+    font-size: 17px;
+    margin-top: 5px;
+}
+
+/* Description text */
+
+.content-card p.text-muted {
+    color: var(--muted) !important;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Form labels */
+
+.form-label {
+    color: #35483a;
+    font-size: 13px;
+    font-weight: 650;
+    margin-bottom: 8px;
+}
+
+/* Input fields */
+
+.form-control,
+.form-select {
+    min-height: 44px;
+    border: 1px solid #dce5dc;
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 14px;
+    color: var(--text);
+    background-color: #fff;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+    .form-control:focus,
+    .form-select:focus {
+        border-color: var(--green);
+        box-shadow: 0 0 0 3px rgba(40, 119, 71, .12);
+        outline: none;
+    }
+
+    .form-control::placeholder {
+        color: #a1aca3;
+        font-size: 13px;
+    }
+
+/* Buttons */
+
+.btn-green {
+    background: var(--green);
+    color: white;
+    border: 1px solid var(--green);
+    border-radius: 8px;
+    padding: 11px 21px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all .2s ease;
+}
+
+    .btn-green:hover,
+    .btn-green:focus {
+        background: var(--green-dark);
+        border-color: var(--green-dark);
+        color: white;
+        transform: translateY(-1px);
+    }
+
+.btn-secondary {
+    border-radius: 8px;
+    padding: 10px 18px;
+}
+
+.btn-outline-success {
+    border: 1px solid var(--green);
+    color: var(--green);
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+}
+
+    .btn-outline-success:hover {
+        background: var(--green);
+        color: white;
+    }
+
+/* Tables */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 9px;
+}
+
+.myfarm-page .table {
+    width: 100%;
+    margin-bottom: 0;
+    border-color: var(--border);
+    font-size: 13.5px;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+    .myfarm-page .table th {
+        background: var(--forest);
+        color: white;
+        padding: 14px 13px;
+        font-size: 12px;
+        font-weight: 650;
+        letter-spacing: .2px;
+        border-color: var(--forest);
+    }
+
+    .myfarm-page .table td {
+        padding: 13px;
+        color: #435247;
+        border-color: var(--border);
+    }
+
+    .myfarm-page .table tbody tr {
+        transition: background .15s ease;
+    }
+
+        .myfarm-page .table tbody tr:hover {
+            background: #f1f7f1;
+        }
+
+        .myfarm-page .table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+    /* GridView command links */
+
+    .myfarm-page .table a {
+        color: var(--green);
+        font-weight: 600;
+        text-decoration: none;
+        margin-right: 8px;
+    }
+
+        .myfarm-page .table a:hover {
+            color: var(--forest);
+            text-decoration: underline;
+        }
+
+/* Selected farm message */
+
+#lblSelectedFarm {
+    display: block;
+    background: var(--sage);
+    color: var(--forest) !important;
+    padding: 13px 15px;
+    border-radius: 8px;
+    border-left: 3px solid var(--green);
+    font-size: 13px;
+    margin-bottom: 22px !important;
+}
+
+/* Message label */
+
+#lblMessage {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Horizontal separators */
+
+.myfarm-page hr {
+    border-color: var(--border);
+    opacity: 1;
+}
+
+/* Back button */
+
+.myfarm-page > a.btn {
+    margin-top: 2px;
+    margin-bottom: 15px;
+}
+
+/* Small helper text */
+
+.myfarm-page small.text-muted {
+    font-size: 12px;
+    color: var(--muted) !important;
+}
+
+/* Laptop and smaller desktop */
+
+@media (max-width: 1200px) {
+    .myfarm-page {
+        padding: 25px !important;
+    }
+
+    .farm-overview-grid {
+        grid-template-columns: minmax(280px, .8fr) minmax(0, 1.2fr);
+        gap: 18px;
+    }
+
+    .content-card {
+        padding: 22px;
+    }
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .farm-overview-grid {
+        grid-template-columns: 1fr;
+    }
+
+        .farm-overview-grid .content-card {
+            margin-bottom: 0;
+        }
+
+    .page-header h2 {
+        font-size: 25px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+    .myfarm-page {
+        padding: 15px !important;
+    }
+
+    .page-header {
+        padding: 23px 20px;
+        border-radius: 11px;
+    }
+
+        .page-header h2 {
+            font-size: 23px;
+        }
+
+        .page-header p {
+            font-size: 13px;
+        }
+
+    .content-card {
+        padding: 18px;
+        border-radius: 11px;
+        margin-bottom: 17px;
+    }
+
+    .section-title {
+        font-size: 17px;
+    }
+
+    .btn-green,
+    .btn-secondary {
+        width: 100%;
+        margin: 4px 0 !important;
+    }
+
+    .myfarm-page .table {
+        font-size: 12px;
+    }
+
+        .myfarm-page .table th,
+        .myfarm-page .table td {
+            padding: 10px;
+        }
+}

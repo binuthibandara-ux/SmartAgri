@@ -1,0 +1,411 @@
+﻿
+:root {
+    --disease-green: #237a45;
+    --disease-dark: #174b30;
+    --disease-light: #edf7ef;
+    --disease-accent: #79b85b;
+    --disease-text: #26382d;
+    --disease-muted: #718075;
+    --disease-border: #e1eae2;
+    --disease-white: #ffffff;
+    --disease-shadow: 0 8px 28px rgba(30, 75, 43, 0.07);
+}
+
+body {
+    background: #f5f8f4;
+    color: var(--disease-text);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Main content */
+
+.disease-page {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 32px;
+}
+
+.disease-heading {
+    margin-bottom: 28px;
+}
+
+    .disease-heading h1 {
+        color: var(--disease-dark);
+        font-size: 30px;
+        font-weight: 750;
+        margin-bottom: 8px;
+    }
+
+    .disease-heading p {
+        color: var(--disease-muted);
+        font-size: 15px;
+        margin: 0;
+        line-height: 1.7;
+    }
+
+/* General cards */
+
+.disease-card {
+    background: var(--disease-white);
+    border: 1px solid var(--disease-border);
+    border-radius: 18px;
+    padding: 26px;
+    box-shadow: var(--disease-shadow);
+    height: 100%;
+}
+
+.disease-card-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--disease-dark);
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.disease-card-subtitle {
+    color: var(--disease-muted);
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+/* Section icons */
+
+.disease-icon {
+    width: 44px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 13px;
+    background: var(--disease-light);
+    color: var(--disease-green);
+    font-size: 21px;
+}
+
+/* Upload area */
+
+.disease-upload-area {
+    min-height: 260px;
+    border: 2px dashed #b8d6bd;
+    border-radius: 16px;
+    background: #f8fcf8;
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+    .disease-upload-area:hover {
+        border-color: var(--disease-green);
+        background: #f0f8f0;
+    }
+
+.upload-leaf-icon {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    background: #e4f3e5;
+    color: var(--disease-green);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-bottom: 16px;
+}
+
+.disease-upload-area h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--disease-dark);
+}
+
+.disease-upload-area p {
+    color: var(--disease-muted);
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.disease-file-input {
+    display: block;
+    width: 100%;
+    max-width: 360px;
+    padding: 10px;
+    border: 1px solid var(--disease-border);
+    border-radius: 10px;
+    background: white;
+    font-size: 13px;
+}
+
+/* Image preview */
+
+.disease-preview {
+    margin-top: 22px;
+}
+
+.disease-preview-label {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: var(--disease-dark);
+}
+
+.disease-image-preview {
+    display: block;
+    width: 100%;
+    max-height: 320px;
+    object-fit: contain;
+    border-radius: 14px;
+    border: 1px solid var(--disease-border);
+    background: #f7faf7;
+    padding: 8px;
+}
+
+/* Buttons */
+
+.btn-detect-disease {
+    width: 100%;
+    padding: 14px 20px;
+    margin-top: 22px;
+    border: none;
+    border-radius: 11px;
+    background: var(--disease-green);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+    .btn-detect-disease:hover {
+        background: var(--disease-dark);
+        transform: translateY(-1px);
+    }
+
+    .btn-detect-disease:disabled {
+        background: #9caf9f;
+        cursor: not-allowed;
+        transform: none;
+    }
+
+.btn-save-disease {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    background: var(--disease-dark);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+    .btn-save-disease:hover {
+        background: var(--disease-green);
+    }
+
+/* Status messages */
+
+.disease-message {
+    display: block;
+    margin-top: 15px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+    .disease-message:empty {
+        display: none;
+    }
+
+/* Prediction result */
+
+.disease-result-card {
+    background: linear-gradient(135deg, #f0f8ef, #ffffff);
+    border: 1px solid #d8ead8;
+    border-radius: 16px;
+    padding: 22px;
+}
+
+.disease-result-label {
+    color: var(--disease-muted);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.disease-predicted-name {
+    color: var(--disease-dark);
+    font-size: 25px;
+    font-weight: 750;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.disease-status {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 12px;
+    border-radius: 30px;
+    background: #fff1d9;
+    color: #8b5b12;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Confidence score */
+
+.disease-confidence {
+    margin-top: 24px;
+}
+
+.disease-confidence-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+    .disease-confidence-top span:first-child {
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--disease-text);
+    }
+
+.disease-confidence-value {
+    color: var(--disease-green);
+    font-size: 18px;
+    font-weight: 750;
+}
+
+.disease-progress {
+    height: 10px;
+    overflow: hidden;
+    background: #e6eee6;
+    border-radius: 20px;
+}
+
+.disease-progress-bar {
+    height: 100%;
+    width: 0%;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #8bc76b, #237a45);
+    transition: width 0.5s ease;
+}
+
+/* Treatment and prevention advice */
+
+.disease-advice-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 22px;
+}
+
+.disease-advice-card {
+    border: 1px solid var(--disease-border);
+    border-radius: 14px;
+    padding: 18px;
+    background: #ffffff;
+}
+
+.disease-advice-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--disease-dark);
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.disease-advice-card ul {
+    padding-left: 19px;
+    margin: 0;
+}
+
+.disease-advice-card li {
+    color: #536458;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 7px;
+}
+
+/* Information notice */
+
+.disease-notice {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    margin-top: 22px;
+    padding: 15px;
+    border: 1px solid #d8e5f6;
+    border-radius: 12px;
+    background: #f0f6ff;
+    color: #38577d;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Detection history */
+
+.disease-history {
+    margin-top: 28px;
+    overflow: hidden;
+}
+
+    .disease-history .table {
+        margin-bottom: 0;
+        vertical-align: middle;
+    }
+
+        .disease-history .table thead th {
+            background: #f2f7f1;
+            color: var(--disease-dark);
+            font-size: 13px;
+            font-weight: 700;
+            padding: 15px;
+            border-bottom: 1px solid var(--disease-border);
+        }
+
+        .disease-history .table tbody td {
+            color: #526256;
+            font-size: 13px;
+            padding: 15px;
+        }
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    .disease-page {
+        padding: 18px 12px;
+    }
+
+    .disease-heading h1 {
+        font-size: 25px;
+    }
+
+    .disease-card {
+        padding: 19px;
+    }
+
+    .disease-upload-area {
+        min-height: 220px;
+    }
+
+    .disease-advice-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .disease-predicted-name {
+        font-size: 22px;
+    }
+}

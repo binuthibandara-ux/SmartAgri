@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Business/Business.csproj" Id="f7e73155-c53b-43fd-9ae5-241a88255022" />
+  <Project Path="DataAccess/DataAccess.csproj" Id="f312aa0a-0d51-4c50-beb7-d1909c6ab4b2" />
+  <Project Path="SmartAgri1/SmartAgri1.csproj" Id="2e3a5585-c7df-4c68-9dba-869d0bf3e6bf" />
+</Solution>

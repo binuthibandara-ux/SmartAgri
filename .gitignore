@@ -1,0 +1,47 @@
+
+# Visual Studio temporary files
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+
+# NuGet packages
+packages/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded private files
+SmartAgri1/Uploads/*
+SmartAgri1/App_Data/*
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Ignore local configuration and secrets
+SmartAgri1/Web.config
+
+# Large machine learning datasets
+PythonML/coffee-leaf-diseases/
+PythonML/Coffee_Classification/
+PythonML/dataset/
+PythonML/PlantVillage/
+PythonML/raw_dataset/
+PythonML/SmartAgri_ML/

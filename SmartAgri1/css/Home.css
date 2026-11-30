@@ -1,0 +1,302 @@
+﻿/* ================================================= */
+/* GENERAL */
+/* ================================================= */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #183b21;
+}
+
+
+/* ================================================= */
+/* NAVIGATION BAR */
+/* ================================================= */
+
+.navbar {
+    padding: 15px 0;
+}
+
+
+.smartagri-logo {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+
+.brand-name {
+    font-size: 25px;
+    font-weight: bold;
+    color: #198754;
+    margin-left: 10px;
+}
+
+
+.nav-link {
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 15px;
+    color: #333 !important;
+}
+
+
+    .nav-link:hover {
+        color: #198754 !important;
+    }
+
+
+    .nav-link.active {
+        color: #198754 !important;
+    }
+
+
+.login-btn {
+    padding: 8px 20px;
+}
+
+
+.register-btn {
+    padding: 8px 20px;
+}
+
+
+/* ================================================= */
+/* HERO SECTION */
+/* ================================================= */
+
+.hero-section {
+    min-height: 80vh;
+    background: #f1f9f3;
+    display: flex;
+    align-items: center;
+}
+
+
+.hero-content {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+
+.hero-small-title {
+    color: #198754;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+
+.hero-title {
+    font-size: 55px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: #183b21;
+}
+
+
+.hero-description {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #666;
+    max-width: 600px;
+    margin-top: 25px;
+}
+
+
+.hero-buttons {
+    margin-top: 30px;
+}
+
+
+    .hero-buttons .btn {
+        padding: 12px 25px;
+        margin-right: 10px;
+    }
+
+
+.hero-image {
+    width: 90%;
+    max-width: 500px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 0;
+    margin: 30px;
+}
+
+.hero-video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    max-height: 70vh;
+    object-fit: cover;
+    margin: 0;
+    border-radius: 0;
+    background: #f1f9f3;
+}
+
+/* ================================================= */
+/* FEATURES SECTION */
+/* ================================================= */
+
+.features-section {
+    padding: 90px 0;
+    background: white;
+}
+
+
+.section-heading {
+    margin-bottom: 50px;
+}
+
+
+.section-small-title {
+    color: #198754;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+.section-heading h2 {
+    font-size: 38px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+.section-description {
+    color: #777;
+    font-size: 17px;
+    margin-top: 15px;
+}
+
+
+/* Feature Card */
+
+.feature-card {
+    background: white;
+    border-radius: 15px;
+    padding: 35px 25px;
+    height: 100%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+
+    .feature-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    }
+
+
+.feature-icon {
+    font-size: 45px;
+    color: #198754;
+    margin-bottom: 20px;
+}
+
+
+.feature-card h5 {
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+.feature-card p {
+    color: #777;
+    line-height: 1.6;
+}
+
+
+/* ================================================= */
+/* ABOUT SECTION */
+/* ================================================= */
+
+.about-section {
+    padding: 90px 0;
+    background: #f8f9fa;
+}
+
+
+.about-title {
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+.about-text {
+    color: #666;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+
+.about-image {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 0;
+}
+
+
+/* ================================================= */
+/* FOOTER */
+/* ================================================= */
+
+.footer-section {
+    background: #183b21;
+    color: white;
+    padding: 25px 0;
+}
+
+
+    .footer-section p {
+        margin: 0;
+    }
+
+
+/* ================================================= */
+/* RESPONSIVE DESIGN */
+/* ================================================= */
+
+@media (max-width: 991px) {
+
+    .hero-section {
+        padding: 60px 0;
+    }
+
+    .hero-title {
+        font-size: 45px;
+    }
+
+    .hero-image, .hero-video {
+        margin-top: 40px;
+    }
+}
+
+
+@media (max-width: 576px) {
+
+    .hero-title {
+        font-size: 36px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .about-title {
+        font-size: 30px;
+    }
+}
+

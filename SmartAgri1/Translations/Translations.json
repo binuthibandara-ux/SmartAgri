@@ -1,0 +1,127 @@
+﻿{
+    "Home": {
+        "en": "Home",
+        "si": "මුල් පිටුව",
+        "ta": "முகப்பு"
+    },
+    "Features": {
+        "en": "Features",
+        "si": "විශේෂාංග",
+        "ta": "அம்சங்கள்"
+    },
+    "About": {
+        "en": "About",
+        "si": "අප ගැන",
+        "ta": "எங்களைப் பற்றி"
+    },
+    "Login": {
+        "en": "Login",
+        "si": "පිවිසෙන්න",
+        "ta": "உள்நுழைய"
+    },
+    "Register": {
+        "en": "Register",
+        "si": "ලියාපදිංචි වන්න",
+        "ta": "பதிவு செய்ய"
+    },
+    "HeroTitle": {
+        "en": "Smarter Farming. Better Future.",
+        "si": "වඩාත් බුද්ධිමත් ගොවිතැනක්. වඩා හොඳ අනාගතයක්.",
+        "ta": "சிறந்த விவசாயம். சிறந்த எதிர்காலம்."
+    },
+    "HeroDescription": {
+        "en": "SmartAgri uses artificial intelligence and agricultural data to help farmers make smarter decisions, improve productivity and reduce resource wastage.",
+        "si": "SmartAgri කෘත්‍රිම බුද්ධිය සහ කෘෂිකාර්මික දත්ත භාවිතයෙන් ගොවීන්ට වඩාත් බුද්ධිමත් තීරණ ගැනීමට, ඵලදායිතාව වැඩි කිරීමට සහ සම්පත් නාස්තිය අඩු කිරීමට උපකාරී වේ.",
+        "ta": "SmartAgri செயற்கை நுண்ணறிவு மற்றும் விவசாயத் தரவுகளைப் பயன்படுத்தி விவசாயிகள் சிறந்த முடிவுகளை எடுக்கவும் உற்பத்தித்திறனை அதிகரிக்கவும் வள விரயத்தைக் குறைக்கவும் உதவுகிறது."
+    },
+    "GetStarted": {
+        "en": "Get Started",
+        "si": "ආරම්භ කරන්න",
+        "ta": "தொடங்குங்கள்"
+    },
+    "LearnMore": {
+        "en": "Learn More",
+        "si": "තවත් දැනගන්න",
+        "ta": "மேலும் அறிக"
+    },
+    "FeaturesTitle": {
+        "en": "SMARTAGRI FEATURES",
+        "si": "SMARTAGRI විශේෂාංග",
+        "ta": "SMARTAGRI அம்சங்கள்"
+    },
+    "FeaturesHeading": {
+        "en": "Intelligent Agriculture Solutions",
+        "si": "බුද්ධිමත් කෘෂිකාර්මික විසඳුම්",
+        "ta": "நுண்ணறிவு விவசாயத் தீர்வுகள்"
+    },
+    "FeaturesDescription": {
+        "en": "Technology that helps farmers make better agricultural decisions.",
+        "si": "වඩා හොඳ කෘෂිකාර්මික තීරණ ගැනීමට ගොවීන්ට උපකාරී වන තාක්ෂණය.",
+        "ta": "சிறந்த விவசாய முடிவுகளை எடுக்க விவசாயிகளுக்கு உதவும் தொழில்நுட்பம்."
+    },
+    "CropRecommendation": {
+        "en": "AI Crop Recommendation",
+        "si": "AI බෝග නිර්දේශය",
+        "ta": "AI பயிர் பரிந்துரை"
+    },
+    "CropDescription": {
+        "en": "Get suitable crop recommendations based on soil and weather conditions.",
+        "si": "පස සහ කාලගුණික තත්ත්වයන් අනුව සුදුසු බෝග නිර්දේශ ලබා ගන්න.",
+        "ta": "மண் மற்றும் வானிலை நிலைமைகளின் அடிப்படையில் பொருத்தமான பயிர் பரிந்துரைகளைப் பெறுங்கள்."
+    },
+    "DiseaseDetection": {
+        "en": "Disease Detection",
+        "si": "රෝග හඳුනාගැනීම",
+        "ta": "நோய் கண்டறிதல்"
+    },
+    "DiseaseDescription": {
+        "en": "Detect plant diseases using AI-powered image analysis.",
+        "si": "AI මත පදනම් වූ රූප විශ්ලේෂණයෙන් ශාක රෝග හඳුනා ගන්න.",
+        "ta": "AI படப் பகுப்பாய்வைப் பயன்படுத்தி தாவர நோய்களைக் கண்டறியுங்கள்."
+    },
+    "Irrigation": {
+        "en": "Smart Irrigation",
+        "si": "ස්මාර්ට් වාරිමාර්ග",
+        "ta": "ஸ்மார்ட் நீர்ப்பாசனம்"
+    },
+    "IrrigationDescription": {
+        "en": "Get intelligent irrigation recommendations for your crops.",
+        "si": "ඔබේ බෝග සඳහා බුද්ධිමත් වාරිමාර්ග නිර්දේශ ලබා ගන්න.",
+        "ta": "உங்கள் பயிர்களுக்கு நுண்ணறிவு நீர்ப்பாசனப் பரிந்துரைகளைப் பெறுங்கள்."
+    },
+    "YieldPrediction": {
+        "en": "Yield Prediction",
+        "si": "අස්වැන්න පුරෝකථනය",
+        "ta": "விளைச்சல் கணிப்பு"
+    },
+    "YieldDescription": {
+        "en": "Predict expected crop yield using agricultural data.",
+        "si": "කෘෂිකාර්මික දත්ත භාවිතයෙන් අපේක්ෂිත අස්වැන්න පුරෝකථනය කරන්න.",
+        "ta": "விவசாயத் தரவுகளைப் பயன்படுத்தி எதிர்பார்க்கப்படும் விளைச்சலைக் கணிக்கவும்."
+    },
+    "AboutSmartAgri": {
+        "en": "ABOUT SMARTAGRI",
+        "si": "SMARTAGRI ගැන",
+        "ta": "SMARTAGRI பற்றி"
+    },
+    "AboutTitle": {
+        "en": "Technology for Better Agriculture",
+        "si": "වඩා හොඳ කෘෂිකර්මාන්තයක් සඳහා තාක්ෂණය",
+        "ta": "சிறந்த விவசாயத்திற்கான தொழில்நுட்பம்"
+    },
+    "AboutDescription1": {
+        "en": "SmartAgri is an intelligent agricultural decision-support system designed to help farmers make informed decisions using artificial intelligence and agricultural data.",
+        "si": "SmartAgri යනු කෘත්‍රිම බුද්ධිය සහ කෘෂිකාර්මික දත්ත භාවිතයෙන් දැනුවත් තීරණ ගැනීමට ගොවීන්ට උපකාර කිරීම සඳහා නිර්මාණය කළ බුද්ධිමත් කෘෂිකාර්මික තීරණ සහායක පද්ධතියකි.",
+        "ta": "SmartAgri என்பது செயற்கை நுண்ணறிவு மற்றும் விவசாயத் தரவுகளைப் பயன்படுத்தி விவசாயிகள் தகவலறிந்த முடிவுகளை எடுக்க உதவும் நுண்ணறிவு விவசாய முடிவு ஆதரவு அமைப்பாகும்."
+    },
+    "AboutDescription2": {
+        "en": "The system provides intelligent support for crop selection, plant disease detection, irrigation management and yield prediction.",
+        "si": "මෙම පද්ධතිය බෝග තෝරාගැනීම, ශාක රෝග හඳුනාගැනීම, වාරිමාර්ග කළමනාකරණය සහ අස්වැන්න පුරෝකථනය සඳහා බුද්ධිමත් සහාය ලබා දෙයි.",
+        "ta": "இந்த அமைப்பு பயிர்த் தேர்வு, தாவர நோய் கண்டறிதல், நீர்ப்பாசன மேலாண்மை மற்றும் விளைச்சல் கணிப்பு ஆகியவற்றிற்கு நுண்ணறிவு ஆதரவை வழங்குகிறது."
+    },
+    "Footer": {
+        "en": "© 2026 SmartAgri. All Rights Reserved.",
+        "si": "© 2026 SmartAgri. සියලුම හිමිකම් ඇවිරිණි.",
+        "ta": "© 2026 SmartAgri. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை."
+    }
+}

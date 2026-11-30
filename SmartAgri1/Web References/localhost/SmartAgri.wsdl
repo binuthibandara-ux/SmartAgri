@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:tns="http://smartagri.lk/services" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" targetNamespace="http://smartagri.lk/services" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://smartagri.lk/services">
+      <s:element name="EmailExists">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="email" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EmailExistsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="EmailExistsResult" type="s:boolean" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetUserByEmail">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="email" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetUserByEmailResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetUserByEmailResult" type="tns:User" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="User">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Email" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Role" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="IsActive" type="s:boolean" />
+          <s:element minOccurs="1" maxOccurs="1" name="CreatedAt" type="s:dateTime" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="HealthCheck">
+        <s:complexType />
+      </s:element>
+      <s:element name="HealthCheckResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="HealthCheckResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RegisterFarmer">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="fullName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="email" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="phone" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="confirmPassword" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="district" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RegisterFarmerResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="RegisterFarmerResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="LoginUser">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="email" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="LoginUserResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="LoginUserResult" type="tns:LoginResponse" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="LoginResponse">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="Success" type="s:boolean" />
+          <s:element minOccurs="0" maxOccurs="1" name="Message" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="FarmerID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="FirstName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Username" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Email" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Role" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetAdminDashboardData">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetAdminDashboardDataResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAdminDashboardDataResult" type="tns:AdminDashboardResponses" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="AdminDashboardResponses">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="Success" type="s:boolean" />
+          <s:element minOccurs="0" maxOccurs="1" name="Message" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="TotalFarmers" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="TotalFarms" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="TotalAIPredictions" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="ActiveUsers" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="RecentUsers">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetOfficerDashboardData">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetOfficerDashboardDataResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetOfficerDashboardDataResult" type="tns:AgricultureOfficerDashboardData" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="AgricultureOfficerDashboardData">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="Success" type="s:boolean" />
+          <s:element minOccurs="0" maxOccurs="1" name="Message" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="AssignedFarmers" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="FarmersMonitored" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="DiseaseReports" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="PendingCases" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="RecentReports" type="tns:ArrayOfOfficerDiseaseReport" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfOfficerDiseaseReport">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="OfficerDiseaseReport" nillable="true" type="tns:OfficerDiseaseReport" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="OfficerDiseaseReport">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="DiseaseRecordID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="FarmerName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CropName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DiseaseName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ReportedDate" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CaseStatus" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetFarmerFields">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="userID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetFarmerFieldsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetFarmerFieldsResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="EmailExistsSoapIn">
+    <wsdl:part name="parameters" element="tns:EmailExists" />
+  </wsdl:message>
+  <wsdl:message name="EmailExistsSoapOut">
+    <wsdl:part name="parameters" element="tns:EmailExistsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetUserByEmailSoapIn">
+    <wsdl:part name="parameters" element="tns:GetUserByEmail" />
+  </wsdl:message>
+  <wsdl:message name="GetUserByEmailSoapOut">
+    <wsdl:part name="parameters" element="tns:GetUserByEmailResponse" />
+  </wsdl:message>
+  <wsdl:message name="HealthCheckSoapIn">
+    <wsdl:part name="parameters" element="tns:HealthCheck" />
+  </wsdl:message>
+  <wsdl:message name="HealthCheckSoapOut">
+    <wsdl:part name="parameters" element="tns:HealthCheckResponse" />
+  </wsdl:message>
+  <wsdl:message name="RegisterFarmerSoapIn">
+    <wsdl:part name="parameters" element="tns:RegisterFarmer" />
+  </wsdl:message>
+  <wsdl:message name="RegisterFarmerSoapOut">
+    <wsdl:part name="parameters" element="tns:RegisterFarmerResponse" />
+  </wsdl:message>
+  <wsdl:message name="LoginUserSoapIn">
+    <wsdl:part name="parameters" element="tns:LoginUser" />
+  </wsdl:message>
+  <wsdl:message name="LoginUserSoapOut">
+    <wsdl:part name="parameters" element="tns:LoginUserResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAdminDashboardDataSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAdminDashboardData" />
+  </wsdl:message>
+  <wsdl:message name="GetAdminDashboardDataSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAdminDashboardDataResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetOfficerDashboardDataSoapIn">
+    <wsdl:part name="parameters" element="tns:GetOfficerDashboardData" />
+  </wsdl:message>
+  <wsdl:message name="GetOfficerDashboardDataSoapOut">
+    <wsdl:part name="parameters" element="tns:GetOfficerDashboardDataResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetFarmerFieldsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetFarmerFields" />
+  </wsdl:message>
+  <wsdl:message name="GetFarmerFieldsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetFarmerFieldsResponse" />
+  </wsdl:message>
+  <wsdl:portType name="SmartAgriSoap">
+    <wsdl:operation name="EmailExists">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Check whether an email is registered.</wsdl:documentation>
+      <wsdl:input message="tns:EmailExistsSoapIn" />
+      <wsdl:output message="tns:EmailExistsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetUserByEmail">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Retrieve a user's public account details by email.</wsdl:documentation>
+      <wsdl:input message="tns:GetUserByEmailSoapIn" />
+      <wsdl:output message="tns:GetUserByEmailSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="HealthCheck">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Check that the SmartAgri service is running.</wsdl:documentation>
+      <wsdl:input message="tns:HealthCheckSoapIn" />
+      <wsdl:output message="tns:HealthCheckSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RegisterFarmer">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Register a new farmer account.</wsdl:documentation>
+      <wsdl:input message="tns:RegisterFarmerSoapIn" />
+      <wsdl:output message="tns:RegisterFarmerSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Login">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Login to a SmartAgri account.</wsdl:documentation>
+      <wsdl:input name="LoginUser" message="tns:LoginUserSoapIn" />
+      <wsdl:output name="LoginUser" message="tns:LoginUserSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAdminDashboardData">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Get administrator dashboard statistics.</wsdl:documentation>
+      <wsdl:input message="tns:GetAdminDashboardDataSoapIn" />
+      <wsdl:output message="tns:GetAdminDashboardDataSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetOfficerDashboardData">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Get agricultural officer dashboard data.</wsdl:documentation>
+      <wsdl:input message="tns:GetOfficerDashboardDataSoapIn" />
+      <wsdl:output message="tns:GetOfficerDashboardDataSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetFarmerFields">
+      <wsdl:input message="tns:GetFarmerFieldsSoapIn" />
+      <wsdl:output message="tns:GetFarmerFieldsSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="SmartAgriSoap" type="tns:SmartAgriSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="EmailExists">
+      <soap:operation soapAction="http://smartagri.lk/services/EmailExists" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetUserByEmail">
+      <soap:operation soapAction="http://smartagri.lk/services/GetUserByEmail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="HealthCheck">
+      <soap:operation soapAction="http://smartagri.lk/services/HealthCheck" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RegisterFarmer">
+      <soap:operation soapAction="http://smartagri.lk/services/RegisterFarmer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Login">
+      <soap:operation soapAction="http://smartagri.lk/services/LoginUser" style="document" />
+      <wsdl:input name="LoginUser">
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output name="LoginUser">
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAdminDashboardData">
+      <soap:operation soapAction="http://smartagri.lk/services/GetAdminDashboardData" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOfficerDashboardData">
+      <soap:operation soapAction="http://smartagri.lk/services/GetOfficerDashboardData" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetFarmerFields">
+      <soap:operation soapAction="http://smartagri.lk/services/GetFarmerFields" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="SmartAgriSoap12" type="tns:SmartAgriSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="EmailExists">
+      <soap12:operation soapAction="http://smartagri.lk/services/EmailExists" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetUserByEmail">
+      <soap12:operation soapAction="http://smartagri.lk/services/GetUserByEmail" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="HealthCheck">
+      <soap12:operation soapAction="http://smartagri.lk/services/HealthCheck" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RegisterFarmer">
+      <soap12:operation soapAction="http://smartagri.lk/services/RegisterFarmer" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Login">
+      <soap12:operation soapAction="http://smartagri.lk/services/LoginUser" style="document" />
+      <wsdl:input name="LoginUser">
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output name="LoginUser">
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAdminDashboardData">
+      <soap12:operation soapAction="http://smartagri.lk/services/GetAdminDashboardData" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOfficerDashboardData">
+      <soap12:operation soapAction="http://smartagri.lk/services/GetOfficerDashboardData" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetFarmerFields">
+      <soap12:operation soapAction="http://smartagri.lk/services/GetFarmerFields" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="SmartAgri">
+    <wsdl:port name="SmartAgriSoap" binding="tns:SmartAgriSoap">
+      <soap:address location="https://localhost:44374/SmartAgri.asmx" />
+    </wsdl:port>
+    <wsdl:port name="SmartAgriSoap12" binding="tns:SmartAgriSoap12">
+      <soap12:address location="https://localhost:44374/SmartAgri.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

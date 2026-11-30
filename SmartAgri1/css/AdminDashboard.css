@@ -1,0 +1,74 @@
+﻿.admin-tag {
+    display: inline-block;
+    background: #183b21;
+    color: white;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 20px;
+    margin-left: 8px;
+}
+
+.data-card {
+    background: white;
+    border-radius: 15px;
+    padding: 10px 25px 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+    .data-table th {
+        text-align: left;
+        padding: 14px 10px;
+        font-size: 13px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        color: #198754;
+        border-bottom: 2px solid #eef2ee;
+    }
+
+    .data-table td {
+        padding: 14px 10px;
+        color: #555;
+        border-bottom: 1px solid #eef2ee;
+    }
+
+    .data-table tr:last-child td {
+        border-bottom: none;
+    }
+
+.role-badge {
+    background: #f1f9f3;
+    color: #198754;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.status-active {
+    background: #d1f2de;
+    color: #146c43;
+}
+
+.status-inactive {
+    background: #f8d7da;
+    color: #b02a37;
+}
+
+.empty-text {
+    display: block;
+    padding: 20px 0;
+    color: #777;
+    text-align: center;
+}
